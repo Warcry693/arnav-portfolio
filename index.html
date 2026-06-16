@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arnav Garg — Analyst. Strategist. Consultant in Making.</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loading-screen">
+    <div class="loader-content">
+      <h1 class="gradient-text">ARNAV</h1>
+      <p>Loading Portfolio...</p>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo gradient-text">ARNAV GARG</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#interests">Interests</a></li>
+        <li><a href="#mythology">Mythology</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-content reveal">
+      <p class="hero-greeting">Hi, I'm</p>
+      <h1 class="hero-name gradient-text">Arnav Garg</h1>
+      <p class="hero-typed">
+        <span id="typed-text"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-description">
+        I am 22, based in Mumbai, and genuinely obsessed with how businesses work,
+        why strategies succeed or fail, and what makes people make the decisions they do.
+        From boardroom thinking to ancient mythology, I chase ideas that challenge me.
+      </p>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="scroll-arrow">&#8964;</div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-container">
+      <h2 class="section-heading gradient-text reveal">About Me</h2>
+      <div class="about-grid">
+        <div class="about-deco gradient-text">A</div>
+        <div class="about-text">
+          <p class="reveal">
+            My name is Arnav Garg and I grew up in Gurgaon, studied business in Mumbai,
+            and somewhere along the way became someone who cannot stop asking why things
+            work the way they do. I am 22 years old and I am passionate about business
+            management and consultancy — not because it sounds impressive, but because
+            I genuinely love the puzzle of it.
+          </p>
+          <p class="reveal">
+            I studied BBA at NMIMS Mumbai Campus, one of India's top business schools,
+            where I was also an active part of Vaayu — a student committee organization
+            that taught me more about coordination, ownership, and real execution than
+            any classroom did.
+          </p>
+          <p class="reveal">
+            I am analytical by nature. I look at a business problem the way some people
+            look at a chess board — trying to see three moves ahead. I have proficiency
+            in Excel, working knowledge of SQL, and a mindset that is always searching
+            for the pattern underneath the noise.
+          </p>
+          <p class="reveal">
+            Outside of work and study I am a singer, a competitive gamer, a football
+            follower, and someone who finds genuine meaning in Greek and Norse mythology.
+            These are not random hobbies — they all feed the same thing in me: a love
+            for depth, story, and understanding systems that most people take at face value.
+          </p>
+          <p class="reveal about-motto">
+            &#8220; The brightest lights cast the darkest shadows. &#8221;
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey">
+    <div class="section-container">
+      <h2 class="section-heading gradient-text reveal">My Journey</h2>
+      <div class="timeline">
+
+        <div class="timeline-item left reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <h3>Growing Up in Gurgaon</h3>
+            <p>Raised in Gurgaon with a curious mind and a competitive spirit. Always drawn to strategy games, patterns, and understanding how things connected beneath the surface.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <h3>High School — KRM Gurgaon</h3>
+            <p>Built my academic foundation at KRM, Gurgaon. Developed discipline, time management, and a growing interest in business and economics.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item left reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <h3>BBA at NMIMS Mumbai</h3>
+            <p>Joined NMIMS Mumbai Campus for my BBA — one of India's most respected business programs. Mumbai changed me. The city is fast, the competition is real, and I loved every bit of it.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <h3>Vaayu Committee — NMIMS</h3>
+            <p>Became an active member of Vaayu, a student-run committee organization at NMIMS. Led initiatives, coordinated teams, and learned what it actually means to execute under pressure. The gap between planning and doing became very real here.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item left reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <h3>Business Analyst — Wiom Internet</h3>
+            <p>Joined Wiom Internet, an internet infrastructure startup, as a Business Analyst. Spent 6 months deep in data, business metrics, and market analysis — learning how real companies make decisions and where they get them wrong.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <h3>General Management — Wiom Internet</h3>
+            <p>After 6 months in analytics, I transitioned into a General Management role at Wiom. Stayed for a total of 13 months. Broader ownership, cross-functional exposure, and a much sharper understanding of how organizations actually run day to day.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item left reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <h3>What Is Next</h3>
+            <p>I am now focused on building toward a career in strategy consulting. I want a role that gives me new problems every single day, challenges my thinking, and lets me help businesses become sharper versions of themselves.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-container">
+      <h2 class="section-heading gradient-text reveal">Skills</h2>
+      <div class="skills-grid">
+
+        <div class="skills-column reveal">
+          <h3 class="skills-subheading">Technical Skills</h3>
+          <div class="skill-item glass-card">
+            <div class="skill-label"><span>Excel</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item glass-card">
+            <div class="skill-label"><span>SQL</span><span>60%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+          </div>
+          <div class="skill-item glass-card">
+            <div class="skill-label"><span>Data Analysis</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-item glass-card">
+            <div class="skill-label"><span>Business Research</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item glass-card">
+            <div class="skill-label"><span>Google Sheets</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item glass-card">
+            <div class="skill-label"><span>Presentation & Reporting</span><span>88%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+        </div>
+
+        <div class="skills-column reveal">
+          <h3 class="skills-subheading">Professional Skills</h3>
+          <div class="skill-item glass-card">
+            <div class="skill-label"><span>Strategic Thinking</span><span>92%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+          </div>
+          <div class="skill-item glass-card">
+            <div class="skill-label"><span>Problem Solving</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item glass-card">
+            <div class="skill-label"><span>Communication</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item glass-card">
+            <div class="skill-label"><span>Analytical Reasoning</span><span>88%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-item glass-card">
+            <div class="skill-label"><span>Team Coordination</span><span>83%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="83"></div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERESTS -->
+  <section id="interests">
+    <div class="section-container">
+      <h2 class="section-heading gradient-text reveal">What Drives Me</h2>
+      <div class="interests-grid">
+
+        <div class="interest-card glass-card reveal">
+          <div class="interest-icon">&#9881;</div>
+          <h3>Business Strategy</h3>
+          <p>I am fascinated by how companies make big decisions, where strategies break down, and what separates businesses that endure from those that collapse. This is not just academic interest — it is what I want to do every day.</p>
+        </div>
+
+        <div class="interest-card glass-card reveal">
+          <div class="interest-icon">&#128202;</div>
+          <h3>Data & Analytics</h3>
+          <p>Excel, SQL, and analytical thinking are tools I use to cut through noise and find what actually matters in a business. I believe every good strategy starts with honest numbers.</p>
+        </div>
+
+        <div class="interest-card glass-card reveal">
+          <div class="interest-icon">&#127918;</div>
+          <h3>Competitive Gaming</h3>
+          <p>Gaming is where I train my brain in real time. Reading opponents, adapting mid-game, making fast calls under pressure. It is strategy with consequences, and I love it.</p>
+        </div>
+
+        <div class="interest-card glass-card reveal">
+          <div class="interest-icon">&#9917;</div>
+          <h3>Football</h3>
+          <p>Football is the most strategic team sport in the world. Every formation, every substitution, every press is a decision with consequences. I follow the game tactically, not just as a fan.</p>
+        </div>
+
+        <div class="interest-card glass-card reveal">
+          <div class="interest-icon">&#9654;</div>
+          <h3>Greek Mythology</h3>
+          <p>Zeus, Athena, Hades, Poseidon. These stories are not just legends — they are the oldest surviving frameworks for thinking about power, leadership, wisdom, and consequence. I keep coming back to them.</p>
+        </div>
+
+        <div class="interest-card glass-card reveal">
+          <div class="interest-icon">&#9876;</div>
+          <h3>Norse Mythology</h3>
+          <p>Odin sacrificed his eye for wisdom. That image has stayed with me. Norse mythology is raw, brutal, and deeply philosophical. Ragnarok is not just an ending — it is a reminder that everything must be rebuilt eventually.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ANALYST -->
+  <section id="analyst">
+    <div class="section-container">
+      <h2 class="section-heading gradient-text reveal">The Analyst</h2>
+      <div class="analyst-grid">
+        <div class="analyst-text">
+          <h3 class="reveal">How I Think About Problems</h3>
+          <p class="reveal">Every business problem is a system. Something is producing an output that nobody wants, or failing to produce one that everyone needs. My instinct is always to find the input that is broken. That is what analytics gives me — the ability to trace backwards from the symptom to the cause.</p>
+          <p class="reveal">At Wiom, I worked with business data every day. I built reports in Excel, tracked KPIs, researched market positioning, and presented findings to decision makers. I learned that data without context is meaningless, and context without data is just opinion.</p>
+          <p class="reveal">I am not a data scientist and I do not want to be. I want to be the person who understands the data well enough to make the right strategic call. The analyst who becomes the consultant.</p>
+        </div>
+        <div class="analyst-boxes">
+          <div class="analyst-box glass-card reveal">
+            <h4>Excel</h4>
+            <p>13 months of daily professional use</p>
+          </div>
+          <div class="analyst-box glass-card reveal">
+            <h4>SQL</h4>
+            <p>Building. Querying. Learning.</p>
+          </div>
+          <div class="analyst-box glass-card reveal">
+            <h4>Research</h4>
+            <p>Market analysis and competitive intelligence</p>
+          </div>
+          <div class="analyst-box glass-card reveal">
+            <h4>Reporting</h4>
+            <p>Translating numbers into decisions</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRATEGIST -->
+  <section id="strategist">
+    <div class="section-container">
+      <h2 class="section-heading gradient-text reveal">The Strategist</h2>
+      <div class="strategist-grid">
+        <div class="glass-card reveal">
+          <h3>Business Thinking</h3>
+          <p>I spent 13 months at a startup watching real business decisions being made — good ones and costly ones. That experience taught me more about strategy than any case study.</p>
+        </div>
+        <div class="glass-card reveal">
+          <h3>Consumer Psychology</h3>
+          <p>People do not make rational decisions. They make emotional ones and justify them with logic. Understanding that gap is the foundation of every good marketing and business strategy.</p>
+        </div>
+        <div class="glass-card reveal">
+          <h3>Consulting Vision</h3>
+          <p>I want to be a strategy consultant because I want new problems every single day. A role where my job is to think harder than anyone else in the room and come back with an answer nobody else saw.</p>
+        </div>
+      </div>
+      <blockquote class="strategy-quote reveal">
+        The brightest lights cast the darkest shadows. Ambition without challenge is just comfort. I am not here for comfort.
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- COMPETITOR -->
+  <section id="competitor">
+    <div class="section-container">
+      <h2 class="section-heading gradient-text reveal">The Competitor</h2>
+      <div class="competitor-grid">
+        <div class="competitor-card glass-card reveal">
+          <div class="competitor-icon">&#127918;</div>
+          <h3>Competitive Gaming</h3>
+          <p>I play to win and I play to learn. Competitive gaming has given me the ability to stay composed when the situation is falling apart, read opponents before they act, and adapt my approach mid-game when the original plan stops working. These are not soft skills — they are the exact same abilities that make a good consultant.</p>
+          <div class="tags">
+            <span class="tag">Strategic Thinking</span>
+            <span class="tag">Adaptability</span>
+            <span class="tag">Pressure Performance</span>
+            <span class="tag">Pattern Recognition</span>
+          </div>
+        </div>
+        <div class="competitor-card glass-card reveal">
+          <div class="competitor-icon">&#9917;</div>
+          <h3>Football</h3>
+          <p>Football is where I learned that tactics matter more than talent. The best team on paper loses to a well-organized side with a clear game plan every single time. I follow football closely and I watch it the way I watch a business — looking for the decisions, not just the results.</p>
+          <div class="tags">
+            <span class="tag">Tactical Thinking</span>
+            <span class="tag">Team Coordination</span>
+            <span class="tag">Discipline</span>
+            <span class="tag">System Awareness</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MYTHOLOGY -->
+  <section id="mythology">
+    <div class="section-container">
+      <h2 class="section-heading gradient-text reveal">Mythology Corner</h2>
+      <p class="myth-intro reveal">
+        Mythology is the world's oldest strategy literature. Every story about gods and heroes is really a story about power, ambition, sacrifice, and consequence. I read mythology the way business students read case studies — looking for the decision that changed everything.
+      </p>
+
+      <h3 class="myth-subheading reveal">Greek Mythology</h3>
+      <div class="flip-grid">
+        <div class="flip-card reveal">
+          <div class="flip-inner">
+            <div class="flip-front glass-card"><h4>Zeus</h4><p>King of the Gods</p></div>
+            <div class="flip-back glass-card"><p>Authority is not just power — it is the weight of every decision you make on behalf of others. Zeus reminds me that leadership is a burden as much as it is a privilege.</p></div>
+          </div>
+        </div>
+        <div class="flip-card reveal">
+          <div class="flip-inner">
+            <div class="flip-front glass-card"><h4>Athena</h4><p>Goddess of Wisdom</p></div>
+            <div class="flip-back glass-card"><p>The goddess who won wars with intelligence rather than brute force. My kind of strategist. Wisdom over weapons, always.</p></div>
+          </div>
+        </div>
+        <div class="flip-card reveal">
+          <div class="flip-inner">
+            <div class="flip-front glass-card"><h4>Hades</h4><p>Ruler of the Underworld</p></div>
+            <div class="flip-back glass-card"><p>The most misunderstood of the gods. Quietly ruling an entire realm, unbothered by reputation. Real power does not need an audience.</p></div>
+          </div>
+        </div>
+        <div class="flip-card reveal">
+          <div class="flip-inner">
+            <div class="flip-front glass-card"><h4>Poseidon</h4><p>God of the Seas</p></div>
+            <div class="flip-back glass-card"><p>Vast, unpredictable, and foundational. The force that shapes coastlines and sinks ships. I think about market forces the same way.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="myth-subheading reveal">Norse Mythology</h3>
+      <div class="norse-grid">
+        <div class="norse-card glass-card reveal" data-modal="odin">
+          <h4>Odin</h4><p>The Allfather</p><span class="click-hint">Click to explore</span>
+        </div>
+        <div class="norse-card glass-card reveal" data-modal="thor">
+          <h4>Thor</h4><p>The Thunderer</p><span class="click-hint">Click to explore</span>
+        </div>
+        <div class="norse-card glass-card reveal" data-modal="loki">
+          <h4>Loki</h4><p>The Trickster</p><span class="click-hint">Click to explore</span>
+        </div>
+        <div class="norse-card glass-card reveal" data-modal="ragnarok">
+          <h4>Ragnarok</h4><p>The End and Rebirth</p><span class="click-hint">Click to explore</span>
+        </div>
+        <div class="norse-card glass-card reveal" data-modal="yggdrasil">
+          <h4>Yggdrasil</h4><p>The World Tree</p><span class="click-hint">Click to explore</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div id="modal-overlay">
+    <div class="modal-card glass-card">
+      <button id="modal-close">&times;</button>
+      <h3 id="modal-title"></h3>
+      <p id="modal-body"></p>
+    </div>
+  </div>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements">
+    <div class="section-container">
+      <h2 class="section-heading gradient-text reveal">Achievements</h2>
+      <div class="achievements-grid">
+        <div class="achievement-card glass-card reveal">
+          <div class="achievement-icon gradient-text">&#127891;</div>
+          <h3>BBA — NMIMS Mumbai</h3>
+          <p>Graduated from one of India's most respected business schools. Three years of hard learning, real exposure, and building the foundation for everything that follows.</p>
+        </div>
+        <div class="achievement-card glass-card reveal">
+          <div class="achievement-icon gradient-text">&#128188;</div>
+          <h3>13 Months at Wiom Internet</h3>
+          <p>Professional experience across Business Analysis and General Management at a growing startup. Real work, real stakes, real learning.</p>
+        </div>
+        <div class="achievement-card glass-card reveal">
+          <div class="achievement-icon gradient-text">&#127942;</div>
+          <h3>Vaayu Committee — NMIMS</h3>
+          <p>Active contributor to NMIMS Mumbai's Vaayu committee. Learned execution, ownership, and what it takes to make things actually happen.</p>
+        </div>
+        <div class="achievement-card glass-card reveal">
+          <div class="achievement-icon gradient-text">&#128218;</div>
+          <h3>Continuous Learner</h3>
+          <p>SQL, Excel, business research, analytics. I keep building because the market keeps moving and I intend to stay ahead of it.</p>
+        </div>
+        <div class="achievement-card glass-card reveal">
+          <div class="achievement-icon gradient-text">&#9889;</div>
+          <h3>The Brightest Lights</h3>
+          <p>My personal belief system: ambition is supposed to be uncomfortable. I have chosen the harder path every time, and I am not done yet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOALS -->
+  <section id="goals">
+    <div class="section-container">
+      <h2 class="section-heading gradient-text reveal">Where I Am Going</h2>
+      <div class="goals-steps">
+        <div class="goal-step glass-card reveal">
+          <div class="goal-number gradient-text">01</div>
+          <h3>Strategy Consulting</h3>
+          <p>Enter a top strategy consulting firm where every engagement is a new problem, a new industry, a new puzzle to solve. This is the role I have been building toward.</p>
+        </div>
+        <div class="goal-arrow reveal">&#8594;</div>
+        <div class="goal-step glass-card reveal">
+          <div class="goal-number gradient-text">02</div>
+          <h3>MBA</h3>
+          <p>Pursue an MBA from a top-tier program to sharpen my strategic thinking, expand my network, and gain the business depth that separates good consultants from great ones.</p>
+        </div>
+        <div class="goal-arrow reveal">&#8594;</div>
+        <div class="goal-step glass-card reveal">
+          <div class="goal-number gradient-text">03</div>
+          <h3>Build and Lead</h3>
+          <p>Eventually move beyond advising and into building. Lead a business unit, launch a venture, or create something that solves a real problem at scale.</p>
+        </div>
+      </div>
+      <p class="goals-closing reveal">
+        I do not have everything figured out. But I know what I want, I know how I think,
+        and I know that I work best when the problem is hard. Give me the hard problems.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-container">
+      <h2 class="section-heading gradient-text reveal">Get In Touch</h2>
+      <p class="contact-intro reveal">
+        Whether you want to talk strategy, business, mythology, gaming, or just connect
+        with someone who will bring genuine energy to the conversation — reach out.
+        I am always open to a good discussion.
+      </p>
+      <div class="contact-buttons reveal">
+        <a href="#" class="contact-btn">LinkedIn</a>
+        <a href="mailto:arnav@email.com" class="contact-btn">Email</a>
+        <a href="#" class="contact-btn" download>Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="gradient-text">Arnav Garg</p>
+    <p>Analyst &bull; Strategist &bull; Consultant in Making</p>
+    <p class="footer-small">Built by Arnav Garg — BBA, NMIMS Mumbai</p>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button id="backToTop">&#8679;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
